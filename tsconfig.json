@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "target": "esnext",
+    "module": "esnext",
+    "jsx": "react-jsx",
+    "strict": true,
+    "allowJs": false,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "noEmit": true,
+    "isolatedModules": true,
+    "types": ["react", "react-native", "react-native/types/modules", "node"]
+  },
+  "extends": "expo/tsconfig.base",
+  "include": ["src", "App.tsx"],
+  "exclude": ["node_modules", "babel.config.js"]
+}
